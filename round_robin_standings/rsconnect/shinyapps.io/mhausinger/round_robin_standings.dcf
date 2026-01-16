@@ -1,0 +1,12 @@
+name: round_robin_standings
+title: round_robin_standings
+username: mhausinger
+account: mhausinger
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 16223929
+bundleId: 11266136
+url: https://mhausinger.shinyapps.io/round_robin_standings/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
